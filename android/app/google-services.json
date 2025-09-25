@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "454531507359",
+    "project_id": "shophub-db0c8",
+    "storage_bucket": "shophub-db0c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454531507359:android:0e2158dfe8e702f585aeaa",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "454531507359-85k2g0k1jrd0fck07t7mkhekflprrcf7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerce_app",
+            "certificate_hash": "2f2675d06142d099ea984260624ac86211b8c8b4"
+          }
+        },
+        {
+          "client_id": "454531507359-0qa075k8vl6m763aueup1t8ei05e65em.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZojesPHcQjLJfFWZagXensemfaLcrG_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "454531507359-0qa075k8vl6m763aueup1t8ei05e65em.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454531507359:android:636d00a8cafa65f085aeaa",
+        "android_client_info": {
+          "package_name": "com.example.shopazon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "454531507359-0qa075k8vl6m763aueup1t8ei05e65em.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZojesPHcQjLJfFWZagXensemfaLcrG_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "454531507359-0qa075k8vl6m763aueup1t8ei05e65em.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
